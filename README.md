@@ -127,3 +127,5 @@ finalizando-saas/
 ## Autor
 
 **Prof. Robert Kennedy**
+
+**Versão:** 1.0.0
