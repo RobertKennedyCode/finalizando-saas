@@ -2,5 +2,14 @@
   "name": "finalizando-saas",
   "version": "1.0.0",
   "description": "Checklist de segurança com 20 itens para revisar um SaaS antes de publicar.",
-  "author": { "name": "Robert Kennedy" }
+  "author": {
+    "name": "Robert Kennedy"
+  },
+  "repository": "https://github.com/RobertKennedyCode/finalizando-saas",
+  "keywords": [
+    "seguranca",
+    "saas",
+    "checklist",
+    "deploy"
+  ]
 }
