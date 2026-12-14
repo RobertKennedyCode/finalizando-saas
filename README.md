@@ -129,3 +129,5 @@ finalizando-saas/
 **Prof. Robert Kennedy**
 
 **Versão:** 1.0.0
+
+**Última atualização:** dezembro de 2026
