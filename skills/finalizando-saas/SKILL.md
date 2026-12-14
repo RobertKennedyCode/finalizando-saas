@@ -9,6 +9,10 @@ Revisão de segurança e prontidão antes de publicar ou entregar um sistema. Us
 
 Objetivo: encontrar falhas, corrigir o que for seguro e mostrar, com evidências, se o sistema pode ir para o ar.
 
+## Exemplo de pedido
+
+"Terminei o sistema. Use a skill finalizando-saas antes do deploy."
+
 ## Como trabalhar
 
 ### Fase 1: Mapear
